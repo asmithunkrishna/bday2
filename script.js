@@ -51,7 +51,23 @@ if (startBtn) {
 
       startBtn.addEventListener("click", () => {
 
-            music.play().catch(() => {});
+            const startBtn = document.getElementById("start");
+const music = document.getElementById("music");
+
+startBtn.addEventListener("click", async () => {
+
+    music.volume = 0.5;
+
+    try{
+        await music.play();
+        console.log("Music started");
+    }catch(err){
+        console.error(err);
+    }
+
+    nextScreen();
+
+});
             nextScreen();
 
       });

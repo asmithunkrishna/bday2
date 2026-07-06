@@ -47,8 +47,6 @@ function nextScreen() {
         START BUTTON
 =========================== */
 
-const startBtn = document.getElementById("start");
-const music = document.getElementById("music");
 
 if (startBtn) {
 

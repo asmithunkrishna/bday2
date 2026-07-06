@@ -47,30 +47,25 @@ function nextScreen() {
         START BUTTON
 =========================== */
 
-if (startBtn) {
-
-      startBtn.addEventListener("click", () => {
-
-            const startBtn = document.getElementById("start");
+const startBtn = document.getElementById("start");
 const music = document.getElementById("music");
 
-startBtn.addEventListener("click", async () => {
+if (startBtn) {
 
-    music.volume = 0.5;
+    startBtn.addEventListener("click", async () => {
 
-    try{
-        await music.play();
-        console.log("Music started");
-    }catch(err){
-        console.error(err);
-    }
+        music.volume = 0.5;
 
-    nextScreen();
+        try {
+            await music.play();
+            console.log("Music Started");
+        } catch (err) {
+            console.error(err);
+        }
 
-});
-            nextScreen();
+        nextScreen();
 
-      });
+    });
 
 }
 

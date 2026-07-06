@@ -47,7 +47,6 @@ function nextScreen() {
         START BUTTON
 =========================== */
 
-
 if (startBtn) {
 
     startBtn.addEventListener("click", async () => {

@@ -54,13 +54,11 @@ if (startBtn) {
 
     startBtn.addEventListener("click", async () => {
 
-        music.volume = 0.5;
-
         try {
+            music.volume = 0.5;
             await music.play();
-            console.log("Music Started");
         } catch (err) {
-            console.error(err);
+            console.log(err);
         }
 
         nextScreen();
@@ -68,21 +66,6 @@ if (startBtn) {
     });
 
 }
-
-/* ===========================
-      CONTINUE BUTTONS
-=========================== */
-
-nextBtns.forEach(btn => {
-
-      btn.addEventListener("click", () => {
-
-            nextScreen();
-
-      });
-
-});
-
 /* ===========================
       CHOICE BUTTONS
 =========================== */

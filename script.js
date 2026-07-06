@@ -64,6 +64,19 @@ if (startBtn) {
 
 }
 /* ===========================
+      CONTINUE BUTTONS
+=========================== */
+
+nextBtns.forEach(btn => {
+
+    btn.addEventListener("click", () => {
+
+        nextScreen();
+
+    });
+
+});
+/* ===========================
       CHOICE BUTTONS
 =========================== */
 
